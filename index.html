@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ICDM Group — Healthcare Innovation &amp; Management</title>
+<meta name="description" content="ICDM Group develops healthcare initiatives in rehabilitation and the arts, combining innovation, consulting, development and management.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%23063437'/%3E%3Cpath d='M16 5V27M5 16H27' stroke='%237ff0cd' stroke-width='6'/%3E%3C/svg%3E">
+<style>
+*{box-sizing:border-box}body{margin:0;color:#103936;background:#f7f7f0;font:17px/1.6 Arial,sans-serif}
+header,footer,.hero{background:#063437;color:#f6faf3}
+.wrap{width:min(88%,1320px);margin:auto}
+nav,footer .wrap,.logo,.links,.cta{display:flex;align-items:center;justify-content:space-between}
+nav,footer .wrap{padding:26px 0;font-size:15px}
+nav{border-bottom:1px solid #ffffff36}
+.logo{gap:10px;font-size:23px;letter-spacing:-1px}
+.logo:before{content:"";width:30px;height:30px;background:repeating-linear-gradient(120deg,#91e8c7 0 4px,transparent 4px 6px);border-radius:50%}
+.links{gap:4vw}a{color:inherit;text-decoration:none}a:hover{text-decoration:underline;text-underline-offset:5px}
+.hero{overflow:hidden}.stage{position:relative;padding:clamp(82px,9vw,150px) 0}
+canvas{position:absolute;width:65%;top:50%;right:-10%;transform:translateY(-50%);pointer-events:none}
+.copy{position:relative}
+small{display:block;font:600 12px/1.5 Arial;letter-spacing:.15em;text-transform:uppercase;color:#34756a}
+.hero small{color:#96e6c6}
+h1,h2,h3{font:normal clamp(48px,6.45vw,102px)/1.04 Georgia,serif;letter-spacing:-.05em;margin:.38em 0}
+em{color:#a6eace;font-weight:400}
+.cta{margin-top:42px;width:fit-content;padding:14px 23px;background:#a6eace;color:#073635;border-radius:40px;gap:32px;font-size:15px}
+section{padding:clamp(58px,7vw,114px) 0}
+.about,.row{display:grid;grid-template-columns:32% 1fr;gap:3%}
+h2{font-size:clamp(40px,4vw,70px);margin:0}
+p{max-width:65ch;color:#375856;margin:1em 0 0}
+.lead{font:normal clamp(25px,2.4vw,39px)/1.28 Georgia;letter-spacing:-.025em;color:inherit;margin:0}
+#projects{background:#e5eee8}
+.row{margin-top:48px;border-top:1px solid #adbfba;padding-top:42px}
+h3{font-size:clamp(32px,3.3vw,54px);margin:0}
+.row a{display:inline-block;margin-top:24px;border-bottom:1px solid}
+footer .wrap{padding:40px 0}
+@media(max-width:760px){.logo{font-size:18px;gap:6px}.logo:before{width:22px;height:22px}nav,footer .wrap{font-size:13px}.stage{padding:62px 0 0}canvas{position:relative;display:block;width:110%;margin:-8% -5% -9%;transform:none;right:auto}.about,.row{display:block}h2,small{margin-bottom:24px}h1{font-size:10vw}.cta{margin-top:26px}.row{margin-top:32px;padding-top:30px}}
+</style>
+</head>
+<body id="top">
+<header><nav class="wrap"><a class="logo" href="#top"><b>ICDM Group</b></a><div class="links"><a href="#about">About us</a><a href="#projects">Projects</a></div></nav></header>
+<main>
+<div class="hero"><div class="wrap stage">
+<div class="copy"><small>ICDM Group &nbsp; / &nbsp; Healthcare</small>
+<h1>Innovation in<br><em>healthcare.</em></h1>
+<a class="cta" href="#projects">Explore our projects <span aria-hidden="true">↓</span></a></div>
+<canvas width="1600" height="1400" aria-hidden="true"></canvas>
+</div></div>
+<section class="wrap about" id="about"><h2>About us</h2><div>
+<p class="lead">ICDM Group brings together four disciplines in healthcare — innovation, consulting, development and management.</p>
+<p>Our work begins with a practical question. What do people need to regain independence or look after their wellbeing in everyday life?</p>
+<p>We bring specialists from different fields together to define that need, design a service around it and coordinate the work of putting it into practice. Our current projects focus on physical rehabilitation and the role of the arts in emotional wellbeing.</p>
+</div></section>
+<section id="projects"><div class="wrap"><h2>Projects in development</h2>
+<article class="row"><small>01 &nbsp; / &nbsp; Physical health</small><div><h3>Rehabilitation with Ukraine</h3>
+<p>In collaboration with Ukraine, we are developing an approach to rehabilitation that combines innovations in orthopaedics with therapeutic care. The aim is to connect orthopaedic support and therapy in a single rehabilitation plan built around each person’s mobility and daily activities.</p></div></article>
+<article class="row"><small>02 &nbsp; / &nbsp; Emotional wellbeing</small><div><h3>Art for Health</h3>
+<p>Art for Health brings the arts into the working day. The initiative combines short, self-guided sensory experiences with live sessions led by arts therapists. It gives people a way to pause, refocus and explore how creative activity can support their wellbeing at work.</p>
+<a href="https://www.artforhealth.lt/" hreflang="lt">Visit Art for Health (in Lithuanian) ↗</a></div></article>
+</div></section>
+</main><footer><div class="wrap"><span>© ICDM Group</span><a href="#top">Back to top ↑</a></div></footer>
+<script>
+const c=document.querySelector('canvas').getContext('2d');
+c.translate(800,700);c.rotate(-.63);c.lineWidth=2;
+for(let i=0;i<190;i++){
+let a=i*Math.PI/95;
+c.beginPath();
+for(let j=0;j<=240;j++){
+let b=j*Math.PI/120,r=395+(158+78*Math.sin(3*a))*Math.cos(b),x=r*Math.cos(a),y=.69*r*Math.sin(a)+142*Math.sin(b)+108*Math.sin(2*a);
+c.lineTo(x,y)}
+c.strokeStyle='hsla('+(161+19*Math.sin(a))+',78%,'+(66+17*Math.cos(2*a))+'%,.6)';c.stroke()}
+</script></body></html>
