@@ -3,27 +3,27 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>ICDM Group — Healthcare Innovation &amp; Management</title>
-<meta name="description" content="ICDM Group develops healthcare initiatives in rehabilitation and the arts, combining innovation, consulting, development and management.">
+<title>ICDM Group — Innovation, Consulting, Development and Management</title>
+<meta name="description" content="ICDM Group provides strategic consulting, project development and management across IT, logistics, education, healthcare and the public sector.">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%2310243b'/%3E%3Cpath d='M16 5V27M5 16H27' stroke='%23dac397' stroke-width='6'/%3E%3C/svg%3E">
 <style>
 *{box-sizing:border-box}body{margin:0;color:#142a43;background:#f9f8f4;font:17px/1.6 Arial,sans-serif}
 header,footer,.hero{background:#10243b;color:#fbf9f4}
 .wrap{width:min(88%,1320px);margin:auto}
-nav,footer .wrap,.logo,.links,.cta{display:flex;align-items:center;justify-content:space-between}
+nav,footer .wrap,.logo,.links{display:flex;align-items:center;justify-content:space-between}
 nav,footer .wrap{padding:26px 0;font-size:15px}
 nav{border-bottom:1px solid #ffffff36}
 .logo{gap:10px;font-size:23px;letter-spacing:-1px}
 .logo:before{content:"";width:30px;height:30px;background:repeating-linear-gradient(120deg,#dbc398 0 4px,transparent 4px 6px);border-radius:50%}
 .links{gap:4vw}a{color:inherit;text-decoration:none}a:hover{text-decoration:underline;text-underline-offset:5px}
-.hero{overflow:hidden}.stage{position:relative;padding:clamp(82px,9vw,150px) 0}
-canvas{position:absolute;width:65%;top:50%;right:-10%;transform:translateY(-50%);pointer-events:none}
-.copy{position:relative}
+.hero{overflow:hidden}
+
+
 small{display:block;font:600 12px/1.5 Arial;letter-spacing:.15em;text-transform:uppercase;color:#52637a}
 .hero small{color:#dac397}
 h1,h2,h3{font:normal clamp(48px,6.45vw,102px)/1.04 Georgia,serif;letter-spacing:-.05em;margin:.38em 0}
 em{color:#e1cca4;font-weight:400}
-.cta{margin-top:42px;width:fit-content;padding:14px 23px;background:#e1cca4;color:#10243b;border-radius:40px;gap:32px;font-size:15px}
+
 section{padding:clamp(58px,7vw,114px) 0}
 .about,.row{display:grid;grid-template-columns:32% 1fr;gap:3%}
 h2{font-size:clamp(40px,4vw,70px);margin:0}
@@ -34,24 +34,113 @@ p{max-width:65ch;color:#405269;margin:1em 0 0}
 h3{font-size:clamp(32px,3.3vw,54px);margin:0}
 .row a{display:inline-block;margin-top:24px;border-bottom:1px solid}
 footer .wrap{padding:40px 0}
-@media(max-width:760px){.logo{font-size:18px;gap:6px}.logo:before{width:22px;height:22px}nav,footer .wrap{font-size:13px}.stage{padding:62px 0 0}canvas{position:relative;display:block;width:110%;margin:-8% -5% -9%;transform:none;right:auto}.about,.row{display:block}h2,small{margin-bottom:24px}h1{font-size:10vw}.cta{margin-top:26px}.row{margin-top:32px;padding-top:30px}}
+@media(max-width:760px){.logo{font-size:18px;gap:6px}.logo:before{width:22px;height:22px}nav,footer .wrap{font-size:13px}.about,.row{display:block}h2,small{margin-bottom:24px}h1{font-size:10vw}.row{margin-top:32px;padding-top:30px}}
 #contact a{text-decoration:underline;text-underline-offset:4px;text-decoration-color:#a88b57}#contact a:hover{text-decoration-color:currentColor}dl{margin:0}dt{font-size:14px;color:#52637a}dd{margin:0 0 16px}.details{display:grid;grid-template-columns:1fr 1fr;gap:26px}.details h3{font:600 19px Arial;letter-spacing:0;margin-bottom:24px}@media(max-width:980px){.details{grid-template-columns:1fr}}@media(max-width:440px){nav{flex-wrap:wrap;gap:16px}.links{width:100%}}.marks{display:flex;align-items:center;gap:10px;margin-top:22px}.marks svg{width:33px;height:22px;border-radius:2px}.projectlogo{display:block;width:154px;height:auto;margin:12px 0 0 -22px;mix-blend-mode:multiply}
 @media(max-width:760px){.marks,.projectlogo{margin-top:10px}.projectlogo{width:126px;margin-left:-18px}}
+.hero{text-align:center;background:radial-gradient(ellipse at 50% 47%,#223e59 0,#10243b 69%);padding:16px 0 26px}
+.map{position:relative;width:min(100%,1180px,137vh);aspect-ratio:2;margin:auto;container-type:inline-size}
+.network,h1 svg{position:absolute;inset:0;width:100%;height:100%}
+.map h1,.map li{position:absolute;transform:translate(-50%,-50%);margin:0;white-space:nowrap}
+.map h1{left:50%;top:50%;width:35%;aspect-ratio:1;display:grid;align-content:center;font:normal 6cqw/1 Georgia;letter-spacing:-.045em}
+h1 span,h1 em{position:relative}h1 em{font-size:.77em}
+.map ul{list-style:none;padding:0;margin:0}
+.map li{font:normal 2.45cqw Georgia;letter-spacing:-.02em}
+.map li:nth-child(1){left:50%;top:6%}
+.map li:nth-child(2){left:18%;top:23%}
+.map li:nth-child(3){left:82%;top:23%}
+.map li:nth-child(4){left:21.5%;top:84%}
+.map li:nth-child(5){left:78.5%;top:84%}
+.disciplines{color:#e6d1aa;letter-spacing:.13em;text-transform:uppercase;font:500 clamp(11px,1.1vw,15px)/1.8 Arial}
+.disciplines i{margin:0 1vw}.down{display:block;width:44px;margin:12px auto 0;font-size:23px}
+@media(max-width:760px){.map{aspect-ratio:1.04}.map h1{width:53%;font-size:9cqw}.map li{font-size:4.7cqw}.disciplines{letter-spacing:.05em;font-size:clamp(10px,2.7vw,14px);padding:0 8px;text-transform:none}.disciplines i{margin:0 .4vw}.hero{padding-top:30px}}
 </style>
 </head>
 <body id="top">
 <header><nav class="wrap"><a class="logo" href="#top"><b>ICDM Group</b></a><div class="links"><a href="#about">About us</a><a href="#projects">Projects</a><a href="#contact">Contact</a></div></nav></header>
 <main>
-<div class="hero"><div class="wrap stage">
-<div class="copy"><small>ICDM Group &nbsp; / &nbsp; Healthcare</small>
-<h1>Innovation in<br><em>healthcare.</em></h1>
-<a class="cta" href="#projects">Explore our projects <span aria-hidden="true">↓</span></a></div>
-<canvas width="1600" height="1400" aria-hidden="true"></canvas>
-</div></div>
+<div class="hero">
+<div class="map">
+<svg class="network" aria-hidden="true" viewBox="0 0 1000 500" preserveAspectRatio="none">
+<g fill="none" stroke="#d7be8c" stroke-width="1.25">
+<path d="M500 250V65M500 250L255 150H180M500 250L745 150H820M500 250L290 385H215M500 250L710 385H785"/>
+</g>
+<g fill="#f3d9a4" stroke="#d7be8c33" stroke-width="10" paint-order="stroke">
+<circle cx="500" cy="65" r="4"/><circle cx="180" cy="150" r="4"/><circle cx="820" cy="150" r="4"/><circle cx="215" cy="385" r="4"/><circle cx="785" cy="385" r="4"/>
+</g></svg>
+<h1><svg aria-hidden="true" viewBox="-180 -180 360 360">
+<defs><radialGradient id="sphere" cx=".35" cy=".29" r=".75"><stop stop-color="#37526a"/><stop offset=".62" stop-color="#152e48"/><stop offset=".95" stop-color="#0e1e32"/><stop offset="1" stop-color="#847966"/></radialGradient></defs>
+<circle r="149" fill="url(#sphere)" stroke="#eed5a6"/>
+<g fill="none" stroke="#e9cea0" stroke-width=".7">
+<circle r="173" opacity=".22" stroke-dasharray="2 5"/><circle r="160" opacity=".4"/>
+<ellipse rx="153" ry="119" transform="rotate(0)" opacity=".23"/>
+<ellipse rx="153" ry="119" transform="rotate(3)" opacity=".23"/>
+<ellipse rx="153" ry="119" transform="rotate(6)" opacity=".23"/>
+<ellipse rx="153" ry="119" transform="rotate(9)" opacity=".23"/>
+<ellipse rx="153" ry="119" transform="rotate(12)" opacity=".23"/>
+<ellipse rx="153" ry="119" transform="rotate(15)" opacity=".23"/>
+<ellipse rx="153" ry="119" transform="rotate(18)" opacity=".23"/>
+<ellipse rx="153" ry="119" transform="rotate(21)" opacity=".23"/>
+<ellipse rx="153" ry="119" transform="rotate(24)" opacity=".23"/>
+<ellipse rx="153" ry="119" transform="rotate(27)" opacity=".23"/>
+<ellipse rx="153" ry="119" transform="rotate(30)" opacity=".23"/>
+<ellipse rx="153" ry="119" transform="rotate(33)" opacity=".23"/>
+<ellipse rx="153" ry="119" transform="rotate(36)" opacity=".23"/>
+<ellipse rx="153" ry="119" transform="rotate(39)" opacity=".23"/>
+<ellipse rx="153" ry="119" transform="rotate(42)" opacity=".23"/>
+<ellipse rx="153" ry="119" transform="rotate(45)" opacity=".23"/>
+<ellipse rx="153" ry="119" transform="rotate(48)" opacity=".23"/>
+<ellipse rx="153" ry="119" transform="rotate(51)" opacity=".23"/>
+<ellipse rx="153" ry="119" transform="rotate(54)" opacity=".23"/>
+<ellipse rx="153" ry="119" transform="rotate(57)" opacity=".23"/>
+<ellipse rx="153" ry="119" transform="rotate(60)" opacity=".23"/>
+<ellipse rx="153" ry="119" transform="rotate(63)" opacity=".23"/>
+<ellipse rx="153" ry="119" transform="rotate(66)" opacity=".23"/>
+<ellipse rx="153" ry="119" transform="rotate(69)" opacity=".23"/>
+<ellipse rx="153" ry="119" transform="rotate(72)" opacity=".23"/>
+<ellipse rx="153" ry="119" transform="rotate(75)" opacity=".23"/>
+<ellipse rx="153" ry="119" transform="rotate(78)" opacity=".23"/>
+<ellipse rx="153" ry="119" transform="rotate(81)" opacity=".23"/>
+<ellipse rx="153" ry="119" transform="rotate(84)" opacity=".23"/>
+<ellipse rx="153" ry="119" transform="rotate(87)" opacity=".23"/>
+<ellipse rx="153" ry="119" transform="rotate(90)" opacity=".23"/>
+<ellipse rx="153" ry="119" transform="rotate(93)" opacity=".23"/>
+<ellipse rx="153" ry="119" transform="rotate(96)" opacity=".23"/>
+<ellipse rx="153" ry="119" transform="rotate(99)" opacity=".23"/>
+<ellipse rx="153" ry="119" transform="rotate(102)" opacity=".23"/>
+<ellipse rx="153" ry="119" transform="rotate(105)" opacity=".23"/>
+<ellipse rx="153" ry="119" transform="rotate(108)" opacity=".23"/>
+<ellipse rx="153" ry="119" transform="rotate(111)" opacity=".23"/>
+<ellipse rx="153" ry="119" transform="rotate(114)" opacity=".23"/>
+<ellipse rx="153" ry="119" transform="rotate(117)" opacity=".23"/>
+<ellipse rx="153" ry="119" transform="rotate(120)" opacity=".23"/>
+<ellipse rx="153" ry="119" transform="rotate(123)" opacity=".23"/>
+<ellipse rx="153" ry="119" transform="rotate(126)" opacity=".23"/>
+<ellipse rx="153" ry="119" transform="rotate(129)" opacity=".23"/>
+<ellipse rx="153" ry="119" transform="rotate(132)" opacity=".23"/>
+<ellipse rx="153" ry="119" transform="rotate(135)" opacity=".23"/>
+<ellipse rx="153" ry="119" transform="rotate(138)" opacity=".23"/>
+<ellipse rx="153" ry="119" transform="rotate(141)" opacity=".23"/>
+<ellipse rx="153" ry="119" transform="rotate(144)" opacity=".23"/>
+<ellipse rx="153" ry="119" transform="rotate(147)" opacity=".23"/>
+<ellipse rx="153" ry="119" transform="rotate(150)" opacity=".23"/>
+<ellipse rx="153" ry="119" transform="rotate(153)" opacity=".23"/>
+<ellipse rx="153" ry="119" transform="rotate(156)" opacity=".23"/>
+<ellipse rx="153" ry="119" transform="rotate(159)" opacity=".23"/>
+<ellipse rx="153" ry="119" transform="rotate(162)" opacity=".23"/>
+<ellipse rx="153" ry="119" transform="rotate(165)" opacity=".23"/>
+<ellipse rx="153" ry="119" transform="rotate(168)" opacity=".23"/>
+<ellipse rx="153" ry="119" transform="rotate(171)" opacity=".23"/>
+<ellipse rx="153" ry="119" transform="rotate(174)" opacity=".23"/>
+<ellipse rx="153" ry="119" transform="rotate(177)" opacity=".23"/>
+</g></svg><span>ICDM</span> <em>Group</em></h1>
+<ul aria-label="Sectors"><li>IT</li><li>Logistics</li><li>Education</li><li>Healthcare</li><li>Public Sector</li></ul></div>
+<div class="disciplines">Innovation <i>·</i> Consulting <i>·</i> Development <i>·</i> Management</div>
+<a class="down" href="#about" aria-label="About ICDM Group">↓</a>
+</div>
 <section class="wrap about" id="about"><h2>About us</h2><div>
-<p class="lead">For 14 years, ICDM Group has developed and managed healthcare projects that bring together specialists from different countries and fields.</p>
-<p>Our work combines healthcare innovation and strategic consulting with project development and management. We help partners identify gaps in care, define shared priorities and coordinate the work needed to put new approaches into practice.</p>
-<p>Our current projects address two aspects of everyday health — regaining independence through physical rehabilitation and supporting emotional wellbeing through the arts.</p>
+<p class="lead">For 14 years, ICDM Group has brought together experienced professionals to develop and manage projects across the private and public sectors.</p>
+<p>Our work spans information technology, logistics, education, healthcare and the public sector. We combine industry expertise with strategic consulting to help organisations assess new opportunities and decide where to invest their time and resources.</p>
+<p>Innovation, consulting, development and management are the four areas of expertise behind our name. We work with partners from the initial business case through to delivery, defining priorities, coordinating teams and measuring progress against agreed objectives.</p>
 </div></section>
 <section id="projects"><div class="wrap"><h2>Projects in development</h2>
 <article class="row"><small>01 &nbsp; / &nbsp; Physical health<span class="marks"><svg role="img" aria-label="Ukraine" viewBox="0 0 54 36"><path fill="#0057b7" d="M0 0H54V18H0Z"/><path fill="#ffd700" d="M0 18H54V36H0Z"/></svg><svg role="img" aria-label="European Union" viewBox="0 0 54 36"><rect width="54" height="36" fill="#003399"/><defs><path id="star" fill="#fc0" d="M0 -2 .45 -.62 1.9 -.62 .73 .24 1.18 1.62 0 .76 -1.18 1.62 -.73 .24 -1.9 -.62 -.45 -.62Z"/></defs><use href="#star" x="27.00" y="6.00"/><use href="#star" x="33.00" y="7.61"/><use href="#star" x="37.39" y="12.00"/><use href="#star" x="39.00" y="18.00"/><use href="#star" x="37.39" y="24.00"/><use href="#star" x="33.00" y="28.39"/><use href="#star" x="27.00" y="30.00"/><use href="#star" x="21.00" y="28.39"/><use href="#star" x="16.61" y="24.00"/><use href="#star" x="15.00" y="18.00"/><use href="#star" x="16.61" y="12.00"/><use href="#star" x="21.00" y="7.61"/></svg></span></small><div><h3>Rehabilitation with Ukraine</h3>
@@ -70,14 +159,4 @@ footer .wrap{padding:40px 0}
 <dt>Email</dt><dd><a href="mailto:info@artforhealth.lt">info@artforhealth.lt</a></dd>
 </dl></div></div></section>
 </main><footer><div class="wrap"><span>© ICDM Group</span><a href="#top">Back to top ↑</a></div></footer>
-<script>
-const c=document.querySelector('canvas').getContext('2d');
-c.translate(800,700);c.rotate(-.63);c.lineWidth=2;
-for(let i=0;i<190;i++){
-let a=i*Math.PI/95;
-c.beginPath();
-for(let j=0;j<=240;j++){
-let b=j*Math.PI/120,r=395+(158+78*Math.sin(3*a))*Math.cos(b),x=r*Math.cos(a),y=.69*r*Math.sin(a)+142*Math.sin(b)+108*Math.sin(2*a);
-c.lineTo(x,y)}
-c.strokeStyle='hsla('+(38+6*Math.sin(a))+',44%,'+(66+17*Math.cos(2*a))+'%,.6)';c.stroke()}
-</script></body></html>
+</body></html>
