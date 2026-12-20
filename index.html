@@ -37,7 +37,7 @@ footer .wrap{padding:40px 0}
 @media(max-width:760px){.logo{font-size:18px;gap:6px}.logo:before{width:22px;height:22px}nav,footer .wrap{font-size:13px}.about,.row{display:block}h2,small{margin-bottom:24px}h1{font-size:10vw}.row{margin-top:32px;padding-top:30px}}
 #contact a{text-decoration:underline;text-underline-offset:4px;text-decoration-color:#a88b57}#contact a:hover{text-decoration-color:currentColor}dl{margin:0}dt{font-size:14px;color:#52637a}dd{margin:0 0 16px}.details{display:grid;grid-template-columns:1fr 1fr;gap:26px}.details h3{font:600 19px Arial;letter-spacing:0;margin-bottom:24px}@media(max-width:980px){.details{grid-template-columns:1fr}}@media(max-width:440px){nav{flex-wrap:wrap;gap:16px}.links{width:100%}}.marks{display:flex;align-items:center;gap:10px;margin-top:22px}.marks svg{width:33px;height:22px;border-radius:2px}.projectlogo{display:block;width:min(242px,100%);height:auto;margin:12px 0 0 max(-37px,-15%);mix-blend-mode:multiply}
 @media(max-width:760px){.marks,.projectlogo{margin-top:10px}.projectlogo{width:190px;margin-left:-29px}}
-.hero{text-align:center;background:radial-gradient(ellipse at 50% 47%,#223e59 0,#10243b 69%);padding:16px 0 26px}
+.hero{text-align:center;background:radial-gradient(ellipse at 50% 43%,#365979 0%,#1c3854 44%,#10243b 79%);padding:16px 0 26px}
 .map{position:relative;width:min(100%,1180px,137vh);aspect-ratio:2;margin:auto;container-type:inline-size}
 .network,h1 svg{position:absolute;inset:0;width:100%;height:100%}
 .map h1,.map li{position:absolute;transform:translate(-50%,-50%);margin:0;white-space:nowrap}
@@ -90,6 +90,9 @@ nav .logo:before{width:42px;height:42px;background:repeating-linear-gradient(120
 @media(max-width:760px){.goldwork{width:128px;margin:12px 0 18px}.skills{margin-bottom:0}.row small{position:relative}.row .goldwork{position:absolute;right:0;bottom:0;margin:0;width:31%}#contact h2{margin-bottom:0}}
 .editorial{display:block;width:100%;aspect-ratio:3;object-fit:cover;margin:28px 0 24px}
 @media(max-width:760px){.editorial{aspect-ratio:2.25;margin:20px 0}}
+.map::before{content:"";position:absolute;pointer-events:none;left:50%;top:50%;transform:translate(-50%,-50%);width:100%;aspect-ratio:1.15;background:radial-gradient(ellipse closest-side,#fff 0%,#fff 28%,#ecf7ffed 33%,#cde6ffab 39%,#97c6f261 49%,#72abe826 66%,transparent 100%);mask-image:linear-gradient(to bottom,transparent 21%,#000 38%,#000 62%,transparent 79%)}
+.map li{text-shadow:0 1px 5px #10243b99}
+@media(max-width:760px){.map::before{width:142%;aspect-ratio:1.05;mask-image:linear-gradient(to bottom,transparent 15%,#000 33%,#000 67%,transparent 85%)}}
 </style>
 </head>
 <body id="top">
